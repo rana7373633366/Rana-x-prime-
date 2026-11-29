@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shahin Rana Session</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: #10111b;
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+  padding: 30px 24px;
+  background: #1b1d2b;
+  border: 1px solid #45465b;
+  border-radius: 22px;
+  text-align: center;
+  box-shadow: 0 10px 40px #0005;
+}
+
+.logo {
+  font-size: 45px;
+  margin-bottom: 12px;
+}
+
+h1 {
+  color: #e4a5ff;
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #aaaabd;
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+}
+
+input {
+  width: 100%;
+  padding: 16px;
+  background: #10111b;
+  border: 1px solid #45465b;
+  border-radius: 10px;
+  color: white;
+  font-size: 15px;
+  margin-bottom: 15px;
+  outline: none;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(90deg,#8739bd,#c15de8);
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+.secondary {
+  background: #303246;
+  border: 1px solid #55566c;
+}
+
+.info {
+  color: #aaaabd;
+  font-size: 12px;
+  line-height: 1.8;
+  margin-top: 20px;
+}
+
+.footer {
+  color: #77798d;
+  font-size: 11px;
+  margin-top: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="logo">🦋</div>
+
+  <h1>SHAHIN RANA</h1>
+
+  <div class="subtitle">
+    WHATSAPP SESSION MANAGER
+  </div>
+
+  <input
+    type="tel"
+    id="phone"
+    placeholder="8801XXXXXXXXX"
+  >
+
+  <button onclick="generate()">
+    Generate Pairing Code
+  </button>
+
+  <button class="secondary" onclick="qrInfo()">
+    QR Code Login
+  </button>
+
+  <div class="info" id="result">
+    Welcome to Shahin Rana Session.<br>
+    Personal WhatsApp Session Manager.
+  </div>
+
+  <div class="footer">
+    © 2026 SHAHIN RANA
+  </div>
+
+</div>
+
+<script>
+function generate() {
+  const phone = document.getElementById("phone").value.trim();
+
+  if (!phone) {
+    alert("Please enter your WhatsApp number.");
+    return;
+  }
+
+  document.getElementById("result").innerText =
+    "Backend is not connected yet.";
+}
+
+function qrInfo() {
+  document.getElementById("result").innerText =
+    "QR Login will be available after backend setup.";
+}
+</script>
+
+</body>
+</html>
